@@ -1,0 +1,18 @@
+# Arquivos compilados do Java
+bin/
+out/
+*.class
+
+# Configurações de IDEs (Eclipse, IntelliJ, VS Code)
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Arquivos temporários
+*.tmp
+*.log
